@@ -1,0 +1,218 @@
+[2026-11-26T19:21:16.498Z][INFO] Command-line: /Applications/Unity/Hub/Editor/6000.6.11f1/Unity.app/Contents/Helpers/PackageManager/Server/UnityPackageManager server -s 5626 --ipc-path /tmp/Unity-Upm-5626.sock -l 2 --log-file /Users/tobi/Documents/nmhu/ssd/interfaces/week11/TT-BSSD5700-11.1/Logs/upm.log
+[2026-11-26T19:21:16.505Z][INFO] IPC server started (IPC path=/tmp/Unity-Upm-5626.sock).
+[2026-11-26T19:21:16.505Z][INFO] Hint: To connect to this UPM instance, launch Unity with the command-line parameter -upmIpcPath Upm-5626.
+[2026-11-26T19:21:17.378Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-26T19:21:17.596Z][INFO] project:list-packages --> 200 (218 ms)
+[2026-11-26T19:21:17.836Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-11-26T19:21:17.838Z][INFO] config:project:get-registries --> 200 (2 ms)
+[2026-11-26T19:21:17.847Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-26T19:21:17.870Z][INFO] project:update-dependencies <-- Request received
+params: {}
+[2026-11-26T19:21:17.882Z][INFO] project:list-packages --> 200 (35 ms)
+[2026-11-26T19:21:17.887Z][INFO] project:update-dependencies --> 200 (17 ms)
+[2026-11-26T19:21:17.981Z][INFO] project:resolve-packages <-- Request received
+params: {}
+[2026-11-26T19:21:18.169Z][INFO] Downloading package [com.unity.package-manager.metadata-6000.6@0.0.106] from registry 'https://packages.unity.com'
+[2026-11-26T19:21:18.674Z][INFO] Finished downloading package [com.unity.package-manager.metadata-6000.6@0.0.106] from registry 'https://packages.unity.com' (size: 11.5 kB, time: 504ms)
+[2026-11-26T19:21:19.802Z][INFO] Downloading package [com.unity.ide.visualstudio@2.0.28] from registry 'https://packages.unity.com'
+[2026-11-26T19:21:20.318Z][INFO] Finished downloading package [com.unity.ide.visualstudio@2.0.28] from registry 'https://packages.unity.com' (size: 890 kB, time: 516ms)
+[2026-11-26T19:21:23.194Z][INFO] project:resolve-packages --> 200 (5213 ms)
+[2026-11-26T19:21:42.227Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-26T19:21:42.248Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-26T19:21:42.280Z][INFO] project:list-packages --> 200 (53 ms)
+[2026-11-26T19:21:42.304Z][INFO] project:list-packages --> 200 (56 ms)
+[2026-11-26T19:21:42.371Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-11-26T19:21:42.373Z][INFO] config:project:get-registries --> 200 (2 ms)
+[2026-11-26T19:21:45.680Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-26T19:21:45.741Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-26T19:21:45.769Z][INFO] project:list-packages --> 200 (89 ms)
+[2026-11-26T19:21:45.814Z][INFO] project:list-packages --> 200 (73 ms)
+[2026-11-26T19:21:50.020Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-26T19:21:50.968Z][INFO] project:list-packages --> 200 (948 ms)
+[2026-11-26T20:25:31.846Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-26T20:25:32.243Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-26T20:25:32.869Z][INFO] project:list-packages --> 200 (626 ms)
+[2026-11-26T20:25:32.869Z][INFO] project:list-packages --> 200 (1024 ms)
+[2026-11-26T22:24:41.754Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-26T22:24:42.149Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-26T22:24:42.885Z][INFO] project:list-packages --> 200 (1133 ms)
+[2026-11-26T22:24:42.885Z][INFO] project:list-packages --> 200 (736 ms)
+[2026-11-27T00:24:19.406Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-27T00:24:20.190Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-27T00:24:20.934Z][INFO] project:list-packages --> 200 (1531 ms)
+[2026-11-27T00:24:20.934Z][INFO] project:list-packages --> 200 (745 ms)
+[2026-11-27T02:24:18.102Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-27T02:24:18.869Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-27T02:24:18.939Z][INFO] project:list-packages --> 200 (838 ms)
+[2026-11-27T02:24:18.961Z][INFO] project:list-packages --> 200 (92 ms)
+[2026-11-27T04:24:06.815Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-27T04:24:07.560Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-27T04:24:07.768Z][INFO] project:list-packages --> 200 (954 ms)
+[2026-11-27T04:24:07.768Z][INFO] project:list-packages --> 200 (208 ms)
+[2026-11-27T06:23:12.578Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-27T06:23:13.370Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-27T06:23:13.744Z][INFO] project:list-packages --> 200 (1167 ms)
+[2026-11-27T06:23:13.745Z][INFO] project:list-packages --> 200 (376 ms)
+[2026-11-27T08:22:15.440Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-27T08:22:16.141Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-27T08:22:16.405Z][INFO] project:list-packages --> 200 (966 ms)
+[2026-11-27T08:22:16.406Z][INFO] project:list-packages --> 200 (265 ms)
+[2026-11-27T10:21:48.514Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-27T10:21:49.519Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-27T10:21:49.551Z][INFO] project:list-packages --> 200 (1038 ms)
+[2026-11-27T10:21:49.582Z][INFO] project:list-packages --> 200 (63 ms)
+[2026-11-27T12:21:21.975Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-27T12:21:22.767Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-27T12:21:23.196Z][INFO] project:list-packages --> 200 (1221 ms)
+[2026-11-27T12:21:23.197Z][INFO] project:list-packages --> 200 (430 ms)
+[2026-11-27T14:20:56.795Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-27T14:20:57.558Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-27T14:20:57.897Z][INFO] project:list-packages --> 200 (1103 ms)
+[2026-11-27T14:20:57.898Z][INFO] project:list-packages --> 200 (340 ms)
+[2026-11-27T16:20:04.024Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-27T16:20:04.818Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-27T16:20:05.013Z][INFO] project:list-packages --> 200 (989 ms)
+[2026-11-27T16:20:05.014Z][INFO] project:list-packages --> 200 (196 ms)
+[2026-11-27T18:19:07.130Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-27T18:19:07.741Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-27T18:19:08.328Z][INFO] project:list-packages --> 200 (587 ms)
+[2026-11-27T18:19:08.328Z][INFO] project:list-packages --> 200 (1199 ms)
+[2026-11-27T20:18:50.751Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-27T20:18:51.254Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-27T20:18:51.913Z][INFO] project:list-packages --> 200 (1166 ms)
+[2026-11-27T20:18:51.913Z][INFO] project:list-packages --> 200 (659 ms)
+[2026-11-27T22:18:48.498Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-27T22:18:49.021Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-27T22:18:49.587Z][INFO] project:list-packages --> 200 (566 ms)
+[2026-11-27T22:18:49.587Z][INFO] project:list-packages --> 200 (1089 ms)
+[2026-11-28T00:18:16.594Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-28T00:18:17.327Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-28T00:18:17.811Z][INFO] project:list-packages --> 200 (1218 ms)
+[2026-11-28T00:18:17.812Z][INFO] project:list-packages --> 200 (486 ms)
+[2026-11-28T00:18:21.758Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-28T00:18:21.823Z][INFO] project:list-packages --> 200 (65 ms)
+[2026-11-28T00:18:22.057Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-28T00:18:22.129Z][INFO] project:list-packages --> 200 (72 ms)
+[2026-11-28T02:17:48.523Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-28T02:17:49.107Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-28T02:17:49.614Z][INFO] project:list-packages --> 200 (507 ms)
+[2026-11-28T02:17:49.615Z][INFO] project:list-packages --> 200 (1093 ms)
+[2026-11-28T04:16:51.088Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-28T04:16:51.895Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-28T04:16:52.154Z][INFO] project:list-packages --> 200 (1067 ms)
+[2026-11-28T04:16:52.154Z][INFO] project:list-packages --> 200 (259 ms)
+[2026-11-28T06:15:49.225Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-28T06:15:49.626Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-28T06:15:50.449Z][INFO] project:list-packages --> 200 (823 ms)
+[2026-11-28T06:15:50.450Z][INFO] project:list-packages --> 200 (1226 ms)
+[2026-11-28T08:15:34.821Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-28T08:15:35.057Z][INFO] Downloading package [com.unity.package-manager.metadata-6000.6@0.0.107] from registry 'https://packages.unity.com'
+[2026-11-28T08:15:35.495Z][INFO] Finished downloading package [com.unity.package-manager.metadata-6000.6@0.0.107] from registry 'https://packages.unity.com' (size: 11.5 kB, time: 437ms)
+[2026-11-28T08:15:35.928Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-28T08:15:36.390Z][INFO] project:list-packages --> 200 (462 ms)
+[2026-11-28T08:15:36.390Z][INFO] project:list-packages --> 200 (1570 ms)
+[2026-11-28T10:14:54.759Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-28T10:14:55.747Z][INFO] project:list-packages --> 200 (990 ms)
+[2026-11-28T10:14:55.832Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-28T10:14:55.895Z][INFO] project:list-packages --> 200 (63 ms)
+[2026-11-28T12:14:20.385Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-28T12:14:20.911Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-28T12:14:21.660Z][INFO] project:list-packages --> 200 (749 ms)
+[2026-11-28T12:14:21.661Z][INFO] project:list-packages --> 200 (1278 ms)
+[2026-11-28T14:14:16.185Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-28T14:14:16.802Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-28T14:14:17.355Z][INFO] project:list-packages --> 200 (553 ms)
+[2026-11-28T14:14:17.356Z][INFO] project:list-packages --> 200 (1173 ms)
+[2026-11-28T16:13:59.979Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-28T16:14:00.602Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-28T16:14:01.070Z][INFO] project:list-packages --> 200 (1100 ms)
+[2026-11-28T16:14:01.070Z][INFO] project:list-packages --> 200 (468 ms)
+[2026-11-28T18:18:05.644Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-28T18:18:05.776Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-28T18:18:05.798Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-28T18:18:05.799Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-28T18:18:05.801Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-28T18:18:05.802Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-28T18:18:05.816Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-28T18:18:05.818Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-28T18:18:05.826Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-28T18:18:05.827Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-28T18:18:05.832Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-28T18:18:05.833Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-28T18:18:05.855Z][ERROR] Unexpected error fetching registry list config: Cannot connect to 'cdn.packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+{
+  stack: "Error: Cannot connect to 'cdn.packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.\n" +
+    '    at convertHttpRequestErrorToUpmError (/home/bokken/build/output/unity/upm/dist/temp/bundle/app.js:155:7607)\n' +
+    '    at runAxiosRequest (/home/bokken/build/output/unity/upm/dist/temp/bundle/app.js:155:10548)\n' +
+    '    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n' +
+    '    at async Object.getJsonAndEtag (/home/bokken/build/output/unity/upm/dist/temp/bundle/app.js:156:107)\n' +
+    '    at async Object.fetchNonCompliantRegistries (/home/bokken/build/output/unity/upm/dist/temp/bundle/app.js:156:3824)\n' +
+    '    at async /home/bokken/build/output/unity/upm/dist/temp/bundle/app.js:156:4975'
+}
+[2026-11-28T18:18:05.862Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-28T18:18:05.863Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-28T18:18:05.863Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-28T18:18:05.863Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-28T18:18:05.864Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-28T18:18:05.864Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-28T18:18:05.866Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-28T18:18:05.867Z][INFO] project:list-packages --> 200 (231 ms)
+[2026-11-30T20:25:25.758Z][INFO] Received shutdown request (SIGTERM), shutting down Unity Package Manager
